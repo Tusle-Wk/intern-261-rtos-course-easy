@@ -1,0 +1,342 @@
+
+t=0 ms dropped=0
+measure        	94543		37%
+IDLE           	0		<1%
+uart           	2688		1%
+sampler        	75271		29%
+proc           	7326		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  324 B
+measure  HWM  464 B
+
+t=1027 ms dropped=0
+measure        	1545997		2%
+IDLE           	13319365		17%
+uart           	41403523		55%
+sampler        	15935760		21%
+proc           	1847188		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  296 B
+measure  HWM  464 B
+
+t=2056 ms dropped=0
+measure        	3203999		2%
+uart           	84643295		57%
+IDLE           	24896064		16%
+sampler        	31888888		21%
+proc           	3723897		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=3116 ms dropped=0
+measure        	4713046		2%
+uart           	134127018		59%
+IDLE           	31897361		14%
+sampler        	48274896		21%
+proc           	5663822		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=4176 ms dropped=0
+measure        	6234857		2%
+uart           	183630919		60%
+IDLE           	38873876		12%
+sampler        	64660908		21%
+proc           	7595273		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=5236 ms dropped=0
+measure        	7763653		2%
+uart           	233130038		61%
+IDLE           	45863732		12%
+sampler        	81046912		21%
+proc           	9511498		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=6296 ms dropped=0
+measure        	9285371		2%
+uart           	282616158		62%
+IDLE           	52858822		11%
+sampler        	97432933		21%
+proc           	11442859		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=7356 ms dropped=0
+measure        	10812889		2%
+uart           	332114560		62%
+IDLE           	59848108		11%
+sampler        	113818937		21%
+proc           	13361334		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=8416 ms dropped=0
+measure        	12343571		2%
+uart           	381620327		62%
+IDLE           	66837574		11%
+sampler        	130204941		21%
+proc           	15269415		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=9476 ms dropped=0
+measure        	13875139		2%
+uart           	431115020		63%
+IDLE           	73825728		10%
+sampler        	146590946		21%
+proc           	17189000		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=10536 ms dropped=0
+measure        	15416945		2%
+IDLE           	83213375		10%
+uart           	478102824		63%
+sampler        	162946041		21%
+proc           	19092648		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=11565 ms dropped=0
+measure        	17063205		2%
+uart           	522905616		62%
+IDLE           	93182278		11%
+sampler        	178868352		21%
+proc           	20961579		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=12617 ms dropped=0
+measure        	18633875		2%
+uart           	571973314		62%
+IDLE           	100109248		11%
+sampler        	195130746		21%
+proc           	22877847		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=13669 ms dropped=0
+measure        	20211102		2%
+uart           	621030798		63%
+IDLE           	107034927		10%
+sampler        	211393152		21%
+proc           	24799054		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=14721 ms dropped=0
+measure        	21788574		2%
+uart           	670102508		63%
+IDLE           	113955168		10%
+sampler        	227655563		21%
+proc           	26711217		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=15773 ms dropped=0
+measure        	23365658		2%
+uart           	719177910		63%
+IDLE           	120875601		10%
+sampler        	243917957		21%
+proc           	28619904		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=16825 ms dropped=0
+measure        	24942988		2%
+uart           	768247134		63%
+IDLE           	127795302		10%
+sampler        	260180359		21%
+proc           	30535247		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=17877 ms dropped=0
+measure        	26520570		2%
+uart           	817328444		63%
+IDLE           	134715199		10%
+sampler        	276442753		21%
+proc           	32438064		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=18929 ms dropped=0
+measure        	28097756		2%
+uart           	866415926		63%
+IDLE           	141635886		10%
+sampler        	292705151		21%
+proc           	34334311		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=19981 ms dropped=0
+measure        	29675198		2%
+uart           	915492657		63%
+IDLE           	148555262		10%
+sampler        	308967558		21%
+proc           	36242358		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=21033 ms dropped=0
+measure        	31252241		2%
+uart           	964582430		63%
+IDLE           	155474825		10%
+sampler        	325229956		21%
+proc           	38137581		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=22085 ms dropped=0
+measure        	32769112		2%
+IDLE           	166596874		10%
+uart           	1009377037		63%
+sampler        	341461429		21%
+proc           	40023381		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=23115 ms dropped=0
+measure        	34487354		2%
+uart           	1056041478		63%
+IDLE           	174740905		10%
+sampler        	357414644		21%
+proc           	41896649		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=24167 ms dropped=0
+measure        	36071028		2%
+uart           	1105096393		63%
+IDLE           	181660560		10%
+sampler        	373677046		21%
+proc           	43820006		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=25219 ms dropped=0
+measure        	37654308		2%
+uart           	1154166242		63%
+IDLE           	188574452		10%
+sampler        	389939453		21%
+proc           	45734575		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=26271 ms dropped=0
+measure        	39237832		2%
+uart           	1203239415		63%
+IDLE           	195488532		10%
+sampler        	406201859		21%
+proc           	47645392		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=27323 ms dropped=0
+measure        	40821594		2%
+uart           	1252306382		63%
+IDLE           	202401876		10%
+sampler        	422464265		21%
+proc           	49562914		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=28375 ms dropped=0
+measure        	42404972		2%
+uart           	1301385504		63%
+IDLE           	209316007		10%
+sampler        	438726667		21%
+proc           	51467881		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=29427 ms dropped=0
+measure        	43988603		2%
+uart           	1350470809		63%
+IDLE           	216230317		10%
+sampler        	454989077		21%
+proc           	53366224		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=30479 ms dropped=0
+measure        	45565608		2%
+uart           	1399560882		63%
+IDLE           	223151411		10%
+sampler        	471251488		21%
+proc           	55259641		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+
+t=31531 ms dropped=0
+measure        	47149060		2%
+uart           	1448647790		63%
+IDLE           	230065234		10%
+sampler        	487513898		21%
+proc           	57157048		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+29-Nov-26 6:02:59 PM -> COM4 Connection unexpectedly lost. Attempting to reconnect automatically...

@@ -11,6 +11,7 @@
 #include "datalogger_types.h"
 #include "mpu6050.h"
 #include "sampler_isr.h"
+#include "measure_task.h"  //lấy macro chân đo, MEASURE_NOISE, noise_task_handle của ex3
 
 #define SAMPLE_QUEUE_LENGTH  64
 
@@ -54,6 +55,12 @@ void TIM3_IRQHandler(void)
 void sampler_timer_callback(void)
 {
     BaseType_t xHigherPriorityTaskWoken = pdFALSE;
+    MEASURE_PIN_ISR(); //chân PB0 lên, cạnh lên là mốc bắt đầu đo latency
+    
+#if MEASURE_NOISE //chỗ tạo worse-case
+    //đánh thức noise_task cùng lúc, priority 4 cao hơn sampler_task nên nó chạy trước và giữ CPU NOISE_BURST_US
+    vTaskNotifyGiveFromISR(noise_task_handle, &xHigherPriorityTaskWoken);
+#endif
     //đánh thức task bị block do chờ qua xTaskNotifyWait() hoặc ulTaskNotifyTake()
     xTaskNotifyFromISR(sampler_task_handle, DWT->CYCCNT, eSetValueWithOverwrite, &xHigherPriorityTaskWoken); 
     portYIELD_FROM_ISR(xHigherPriorityTaskWoken); //nhảy qua task có độ ưu tiên cao hơn task hiện tại ngay nếu có

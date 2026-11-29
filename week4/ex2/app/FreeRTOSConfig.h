@@ -12,9 +12,12 @@
 #define configMAX_TASK_NAME_LEN                 16
 #define configTOTAL_HEAP_SIZE                   ((size_t) MAX_HEAP_BYTES) //week4 rtosconfig
 #define configUSE_TRACE_FACILITY                1 //week4 rtosconfig
-#define configGENERATE_RUN_TIME_STATS           1 //week4 rtosconfig
-#define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS()          //DWT đã bật trong sampler_isr_init()
-#define portGET_RUN_TIME_COUNTER_VALUE()        (*(volatile uint32_t *)0xE0001004) //DWT->CYCCNT
+#define configGENERATE_RUN_TIME_STATS           1 //week4 rtosconfig, bật vTaskGetRunTimeStats
+#define configUSE_STATS_FORMATTING_FUNCTIONS    1 //ex3: để dùng vTaskGetRunTimeStats()
+void measure_timer_init(void);                  //định nghĩa trong measure_task.c, khai báo trước khi các macro bên dưới được dùng trong tasks.c
+uint32_t measure_timer_value(void);
+#define portCONFIGURE_TIMER_FOR_RUN_TIME_STATS()          measure_timer_init() //gọi một lần khi bắt đầu scheduler, bật DWT
+#define portGET_RUN_TIME_COUNTER_VALUE()        measure_timer_value() //DWT->CYCCNT, đọc để cộng thời gian chạy cho task vừa rời CPU
 
 //cấp phát bộ nhớ: queue, stream buffer, task đều cấp phát động
 #define configSUPPORT_DYNAMIC_ALLOCATION        1
@@ -52,6 +55,7 @@
 
 //API cần bật
 #define INCLUDE_vTaskSuspend                    1      //để portMAX_DELAY chờ vô hạn (xQueueReceive, xStreamBufferReceive, xTaskNotifyWait)
+#define INCLUDE_vTaskDelay                      1      //ex3: measure_task dùng vTaskDelay
 
 //map 3 handler của port sang vector table
 #define vPortSVCHandler                         SVC_Handler

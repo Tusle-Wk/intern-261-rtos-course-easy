@@ -1,0 +1,377 @@
+
+t=0 ms dropped=0
+measure        	71587		22%
+IDLE           	0		<1%
+uart           	2664		<1%
+noise          	59804		19%
+sampler        	62029		19%
+proc           	7059		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  324 B
+measure  HWM  488 B
+noise    HWM  388 B
+
+t=1042 ms dropped=0
+measure        	1915528		2%
+uart           	39828586		52%
+IDLE           	3720202		4%
+noise          	12071481		15%
+sampler        	16244816		21%
+proc           	1878845		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  488 B
+noise    HWM  388 B
+
+t=2168 ms dropped=16
+measure        	3615972		2%
+uart           	86873084		55%
+IDLE           	3720202		2%
+noise          	25000050		15%
+sampler        	33662910		21%
+proc           	4003240		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  464 B
+noise    HWM  388 B
+
+t=3294 ms dropped=68
+measure        	5269946		2%
+uart           	133897465		56%
+IDLE           	3720202		1%
+noise          	37905694		15%
+sampler        	51050112		21%
+proc           	6104039		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  456 B
+noise    HWM  388 B
+
+t=4420 ms dropped=120
+measure        	6924304		2%
+uart           	180921453		56%
+IDLE           	3720202		1%
+noise          	50811376		15%
+sampler        	68437323		21%
+proc           	8204800		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  456 B
+noise    HWM  388 B
+
+t=5546 ms dropped=173
+measure        	8572648		2%
+uart           	227952360		56%
+IDLE           	3720202		<1%
+noise          	63717018		15%
+sampler        	85824532		21%
+proc           	10304698		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  456 B
+noise    HWM  388 B
+
+t=6672 ms dropped=225
+measure        	10239236		2%
+uart           	274964100		57%
+IDLE           	3720202		<1%
+noise          	76622696		15%
+sampler        	103211741		21%
+proc           	12405483		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  456 B
+noise    HWM  388 B
+
+t=7798 ms dropped=277
+measure        	11906627		2%
+uart           	321975065		57%
+IDLE           	3720202		<1%
+noise          	89528350		15%
+sampler        	120598952		21%
+proc           	14506268		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  456 B
+noise    HWM  388 B
+
+t=8924 ms dropped=330
+measure        	13574913		2%
+uart           	368986077		57%
+IDLE           	3720202		<1%
+noise          	102433996		15%
+sampler        	137986154		21%
+proc           	16606116		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
+
+t=10052 ms dropped=383
+measure        	15256385		2%
+uart           	416070007		57%
+IDLE           	3720202		<1%
+noise          	115362811		15%
+sampler        	155404246		21%
+proc           	18709807		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
+
+t=11180 ms dropped=435
+measure        	16943732		2%
+uart           	463147359		57%
+IDLE           	3720202		<1%
+noise          	128291440		15%
+sampler        	172822340		21%
+proc           	20814385		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
+
+t=12308 ms dropped=488
+measure        	18625244		2%
+uart           	510231493		57%
+IDLE           	3720202		<1%
+noise          	141220009		15%
+sampler        	190240434		21%
+proc           	22918076		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
+
+t=13436 ms dropped=540
+measure        	20319445		2%
+uart           	557302037		57%
+IDLE           	3720202		<1%
+noise          	154148636		15%
+sampler        	207658528		21%
+proc           	25022610		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
+
+t=14564 ms dropped=593
+measure        	22002065		2%
+uart           	604385102		57%
+IDLE           	3720202		<1%
+noise          	167077201		15%
+sampler        	225076613		21%
+proc           	27126275		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
+
+t=15690 ms dropped=646
+measure        	23671845		2%
+uart           	651394413		57%
+IDLE           	3720202		<1%
+noise          	179983043		15%
+sampler        	242463822		21%
+proc           	29226133		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
+
+t=16816 ms dropped=698
+measure        	25347756		2%
+uart           	698396758		57%
+IDLE           	3720202		<1%
+noise          	192888835		15%
+sampler        	259851029		21%
+proc           	31326878		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
+
+t=17944 ms dropped=751
+measure        	27043936		2%
+uart           	745466192		57%
+IDLE           	3720202		<1%
+noise          	205817504		15%
+sampler        	277269119		21%
+proc           	33430505		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
+
+t=19072 ms dropped=803
+measure        	28734073		2%
+uart           	792540856		57%
+IDLE           	3720202		<1%
+noise          	218746071		15%
+sampler        	294687213		21%
+proc           	35535043		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
+
+t=20200 ms dropped=856
+measure        	30425345		2%
+uart           	839615257		57%
+IDLE           	3720202		<1%
+noise          	231674670		15%
+sampler        	312105296		21%
+proc           	37638688		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
+
+t=21328 ms dropped=909
+measure        	32109380		2%
+uart           	886696888		57%
+IDLE           	3720202		<1%
+noise          	244603259		15%
+sampler        	329523390		21%
+proc           	39742339		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
+
+t=22456 ms dropped=961
+measure        	33792675		2%
+uart           	933778436		57%
+IDLE           	3720202		<1%
+noise          	257531828		15%
+sampler        	346941484		21%
+proc           	41846833		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
+
+t=23582 ms dropped=1014
+measure        	35470630		2%
+uart           	980779804		57%
+IDLE           	3720202		<1%
+noise          	270437478		15%
+sampler        	364328693		21%
+proc           	43946651		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
+
+t=24708 ms dropped=1066
+measure        	37148525		2%
+uart           	1027780233		57%
+IDLE           	3720202		<1%
+noise          	283343240		15%
+sampler        	381715902		21%
+proc           	46047356		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
+
+t=25836 ms dropped=1119
+measure        	38852955		2%
+uart           	1074841454		57%
+IDLE           	3720202		<1%
+noise          	296271879		15%
+sampler        	399133987		21%
+proc           	48150981		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
+
+t=26964 ms dropped=1172
+measure        	40551326		2%
+uart           	1121908725		57%
+IDLE           	3720202		<1%
+noise          	309200556		15%
+sampler        	416552081		21%
+proc           	50254568		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
+
+t=28092 ms dropped=1224
+measure        	42242775		2%
+uart           	1168982101		57%
+IDLE           	3720202		<1%
+noise          	322129139		15%
+sampler        	433970175		21%
+proc           	52359066		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
+
+t=29220 ms dropped=1277
+measure        	43935278		2%
+uart           	1216055264		57%
+IDLE           	3720202		<1%
+noise          	335057768		15%
+sampler        	451388269		21%
+proc           	54462677		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
+
+t=30348 ms dropped=1330
+measure        	45627035		2%
+uart           	1263129159		57%
+IDLE           	3720202		<1%
+noise          	347986413		15%
+sampler        	468806361		21%
+proc           	56566288		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
+
+t=31476 ms dropped=1382
+measure        	47317968		2%
+uart           	1310203044		57%
+IDLE           	3720202		<1%
+noise          	360915062		15%
+sampler        	486224455		21%
+proc           	58670736		2%
+sampler  HWM  284 B
+proc     HWM  296 B
+uart     HWM  264 B
+measure  HWM  424 B
+noise    HWM  388 B
